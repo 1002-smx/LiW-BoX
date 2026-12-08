@@ -1,0 +1,23 @@
+{
+  "name": "Gemma 系列",
+  "description": "Google Gemma：官方模板不支持 system 角色（系统提示并入首条用户消息）；训练上下文 8192；中文能力较弱，提示词固定用英语（prompt_language）。",
+  "match_keywords": [
+    "gemma"
+  ],
+  "system_role": false,
+  "n_ctx": 8192,
+  "thinking": {
+    "enabled": false,
+    "no_think_suffix": "\n/no_think",
+    "filter_think_tags": false
+  },
+  "decision": {
+    "temperature": 0.0,
+    "max_tokens": 32
+  },
+  "search_queries": {
+    "temperature": 0.0,
+    "max_tokens": 128
+  },
+  "prompt_language": "en_US"
+}

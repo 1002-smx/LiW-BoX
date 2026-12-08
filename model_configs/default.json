@@ -1,0 +1,18 @@
+{
+  "name": "标准模型",
+  "description": "通用默认配置：Llama / Mistral / Gemma / GLM / Qwen2.5 等非思考型模型。不注入思考指令，不过滤思考标签。",
+  "match_keywords": [],
+  "thinking": {
+    "enabled": false,
+    "no_think_suffix": "",
+    "filter_think_tags": false
+  },
+  "decision": {
+    "temperature": 0.0,
+    "max_tokens": 32
+  },
+  "search_queries": {
+    "temperature": 0.0,
+    "max_tokens": 128
+  }
+}

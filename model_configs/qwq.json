@@ -1,0 +1,18 @@
+{
+  "name": "QwQ 系列",
+  "description": "Qwen QwQ 推理模型（Qwen3 架构版）：支持 /no_think 指令与 <think> 标签。若你的 QwQ 版本不支持该指令，把 thinking.enabled 改为 false。",
+  "match_keywords": ["qwq"],
+  "thinking": {
+    "enabled": true,
+    "no_think_suffix": "\n/no_think",
+    "filter_think_tags": true
+  },
+  "decision": {
+    "temperature": 0.0,
+    "max_tokens": 64
+  },
+  "search_queries": {
+    "temperature": 0.0,
+    "max_tokens": 256
+  }
+}

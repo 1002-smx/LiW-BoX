@@ -1,0 +1,18 @@
+{
+  "name": "DeepSeek-R1 系列",
+  "description": "DeepSeek-R1 / R1-Distill 推理模型：思考深度由训练固化、无法完全关闭（/no_think 对其无效）。关闭开关时注入「直接输出答案」指令（部分量化版会照做、可省下思考时间），思考内容包在 <think> 标签中，由程序过滤兜底。",
+  "match_keywords": ["deepseek-r1"],
+  "thinking": {
+    "enabled": true,
+    "no_think_suffix": "\n请直接输出最终答案，不要输出任何思考过程。",
+    "filter_think_tags": true
+  },
+  "decision": {
+    "temperature": 0.0,
+    "max_tokens": 512
+  },
+  "search_queries": {
+    "temperature": 0.0,
+    "max_tokens": 256
+  }
+}
