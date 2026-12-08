@@ -1,0 +1,49 @@
+# CLI 版依赖（由 requirements.txt 精简：去掉 GUI 专属的 PySide6 与 matplotlib 家族）
+# 注意：GUI 需要完整版 requirements.txt
+# 提示：llama_cpp_python 默认装 PyPI 的 CPU 版轮子；如需 CUDA 加速需按
+#       本项目记录的编译方式从源码构建（本机现装的是 CUDA 编译版 0.3.16）。
+attrs==26.1.0
+beautifulsoup4==4.15.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+cmake==4.5.1
+colorama==0.4.6
+cryptography==51.0.1
+diskcache==5.6.3
+et_xmlfile==2.0.0
+filelock==4.3.3
+h11==0.16.0
+idna==3.21
+Jinja2==3.1.6
+llama_cpp_python==0.3.16
+lxml==6.2.1
+MarkupSafe==3.0.4
+modelscope==1.40.3
+modelscope-hub==0.7.3
+ninja==1.13.2
+numpy==2.5.5
+openpyxl==3.1.5
+outcome==1.3.0.post0
+packaging==26.4
+pathspec==1.1.1
+pycparser==3.12
+pypdf==7.2.0
+PySocks==1.7.1
+python-docx==1.2.0
+requests==2.34.2
+scikit_build_core==1.1.2
+selenium==4.54.0
+setuptools==84.2.1
+sniffio==1.3.1
+sortedcontainers==2.4.0
+soupsieve==4.1.4
+tqdm==4.70.1
+trio==0.35.0
+trio-websocket==0.12.2
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+websocket-client==1.9.2
+wheel==0.48.0
+wsproto==1.3.2
